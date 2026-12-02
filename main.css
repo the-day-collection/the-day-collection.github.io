@@ -153,10 +153,20 @@ h2 {
     padding: 1vw 0vw 2vw 0vw;
     font-family: calibri, arial, sans-serif;
     font-style: italic;
-    text-shadow: 0.2vw 0.2vw 0.2vw rgba(9, 9, 9, 0.5);
+    text-shadow: 0.2vw 0.2vw 0.2vw rgba(9, 9, 9, 0.8);
     color: rgba(230, 230, 255, 0.9);
     font-size: calc(0.75em + 0.5vw);
-    text-align: center; 
+    text-align: center;
+}
+    
+.footer a {
+  color: inherit;
+}
+
+.footer a:hover {
+  color: #06a; 
+}
+
 }
 
 /* --- TABLET SCREEN (2 CARDS PER ROW) --- */
